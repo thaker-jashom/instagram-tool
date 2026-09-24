@@ -4,4 +4,3 @@ dist
 coverage
 logs
 *.log
-config.bat
